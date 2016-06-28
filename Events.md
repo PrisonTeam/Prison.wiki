@@ -6,11 +6,39 @@ Here is an example event.
 
 ```java
 public class MyEvent {
+    
+    public MyEvent() {
+    }
 
 }
 ```
 
 That's all you have to do! You can add variables and methods as you please, just as you would a normal class.
+
+## Canceling a custom event
+
+An event can be canceled by implementing "Cancelable" in your custom event class
+
+```java
+public class MyEvent implements Cancelable {
+
+    private boolean isCanceled = false;
+
+    public MyEvent() {
+    }
+    
+    @Override
+    public boolean isCanceled() {
+        return this.isCanceled;
+    }
+
+    @Override
+    public void setCanceled(boolean canceled) {
+        this.isCanceled = canceled;
+    }
+
+}
+```
 
 ## Calling an Event
 
@@ -36,7 +64,7 @@ public class MyListener {
 }
 ```
 
-As you can see, it is very similar to Bukkit's listener API.
+Again, it is very similar to Bukkit's listener API.
 
 ## Registering a Listener
 
@@ -49,6 +77,3 @@ Prison.getInstance().getEventBus().register(new MyListener());
 
 Now, when MyEvent is posted, the onMyEvent method in your listener will be called.
 
-## Drawbacks of the EventBus
-
-With the EventBus API from Guava, there is no concept of cancelling an event or setting a listener's priority. However, Prison currently has no need for it and therefore it has been a nonissue so far.
