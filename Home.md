@@ -1,4 +1,4 @@
-![Prison](https://i.imgsafe.org/874e61d951.png)
+![Prison](http://i.imgsafe.org/21ac1df7ef.png)
 
 [![User Documentation](https://i.imgsafe.org/8b43909359.png)](User Documentation)
 [![Developer Documentation](https://i.imgsafe.org/8b43918c13.png)](Developer Documentation)
