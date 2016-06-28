@@ -4,7 +4,7 @@ Prison uses Google Guava's [Event Bus](https://github.com/google/guava/wiki/Even
 
 Here is an example event.
 
-```
+```java
 public class MyEvent {
 
 }
@@ -16,7 +16,7 @@ That's all you have to do! You can add variables and methods as you please, just
 
 With the event bus, calling an event is also known as "posting" an event. So, let's post the event we just created.
 
-```
+```java
 // ...
 Prison.getInstance().getEventBus().post(new MyEvent());
 ``` 
@@ -25,7 +25,7 @@ Prison.getInstance().getEventBus().post(new MyEvent());
 
 A listener is what contains the method that is triggered when a certain event is posted. Listeners can listen to as many events as they want.
 
-```
+```java
 public class MyListener {
 
       @Subscribe
@@ -42,7 +42,7 @@ As you can see, it is very similar to Bukkit's listener API.
 
 Here is how to register a listener:
 
-```
+```java
 // ...
 Prison.getInstance().getEventBus().register(new MyListener());
 ```
