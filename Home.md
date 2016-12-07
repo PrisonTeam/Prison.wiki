@@ -1,7 +1,7 @@
 ![Prison](https://static.mc-prison.tech/assets/images/banner.png)
 
-[![User Documentation](https://static.mc-prison.tech/assets/img/UserDocs.png)](User Documentation)
-[![Developer Documentation](https://static.mc-prison.tech/assets/img/DevDocs.png)](Developer Documentation)
+[![User Documentation](https://static.mc-prison.tech/assets/images/UserDocs.png)](User Documentation)
+[![Developer Documentation](https://static.mc-prison.tech/assets/images/DevDocs.png)](Developer Documentation)
 
 1. [What is Prison?](#what-is-prison)
 2. [Why should I use Prison?](#why-should-i-use-prison)
