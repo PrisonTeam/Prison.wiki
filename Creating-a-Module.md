@@ -120,7 +120,7 @@ import tech.mcprison.prison.Prison;
 }
 ```
 
-> *Note:* There is no quick way to get your plugin's version in Sponge. We are just setting the version number raw here, so be sure to keep it synchronized with the version value in your `@Plugin` annotation.
+> **Note:** There is no quick way to get your plugin's version in Sponge. We are just setting the version number raw here, so be sure to keep it synchronized with the version value in your `@Plugin` annotation.
 
 ## Loading your module
 
