@@ -5,7 +5,7 @@ You can retrieve an instance of the Output class using `Output.get()`. Here is a
 ```java
 Output.get().logInfo("This is a test message. This also does %s for you.", "String.format");
 
-// For warn and error, you can put as many Exceptions as you want, and they will be printed neatly.
+// For warn and error, you can put as many Exceptions as you want (or none at all), and they will be printed neatly.
 Output.get().logWarn("This is a warning message with different colors.", new Exception("Why not?"));
 Output.get().logError("This is an error message with different colors.", new Exception("The iguanas have escaped the zoo."));
 ```
