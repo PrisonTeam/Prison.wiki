@@ -14,6 +14,8 @@ If you wish to depend on a module, include it in your project dependencies and s
 TestModule testModule = (TestModule) Prison.get().getModuleManager().getModule("Test");
 ```
 
+> **Note:** Remember to add the module you are depending on to your Spigot `plugin.yml` or Sponge `@Plugin` annotation to ensure they load in the correct sequence. If you don't do this, problems will occur when depending on other modules, just as they would when depending on any other plugins.
+
 # Module Status
 
 Module statuses are used to convey to both the user and Prison-Core that your module is not functioning normally. During the module enable process, the status of the module is null. After a successful enable, the status is automatically changed to "&aEnabled" (notice the color code).
