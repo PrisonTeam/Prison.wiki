@@ -110,7 +110,8 @@ import org.spongepowered.api.event.game.state.GameStartedServerEvent;
 import org.spongepowered.api.plugin.Plugin;
 import tech.mcprison.prison.Prison;
 
-@Plugin(id = "prison-demo", name = "PrisonDemo", version = "1.0.0") public class DemoSponge {
+@Plugin(id = "prison-demo", name = "PrisonDemo", version = "1.0.0", dependencies = {
+    @Dependency(id = "prison")}) public class DemoSponge {
 
     @Listener public void onServerStart(GameStartedServerEvent event) {
         Prison.get().getModuleManager().registerModule(new DemoModule("1.0.0")); // See the note
