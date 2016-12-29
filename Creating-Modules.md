@@ -14,4 +14,4 @@ Modules should follow the [semantic versioning](http://semver.org) format for ve
 
 ### Naming
 
-Modules are usually named with the "Prison-" prefix. This notifies users that the module requires Prison to be installed.
+Modules are usually named with the "Prison-" prefix. This hints to users that the module is part of the Prison ecosystem.
