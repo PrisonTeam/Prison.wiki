@@ -5,5 +5,5 @@
 * [Creating a module](https://github.com/MC-Prison/Prison/wiki/Creating-a-Module)
 * [The module manager](https://github.com/MC-Prison/Prison/wiki/The-Module-Manager)
 
-### Libraries
+### APIs
 * [Scoreboards](https://github.com/MC-Prison/Prison/wiki/Scoreboard-API)
