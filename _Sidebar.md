@@ -6,4 +6,5 @@
 * [The module manager](https://github.com/MC-Prison/Prison/wiki/The-Module-Manager)
 
 ### APIs
+* [Events System](https://github.com/MC-Prison/Prison/wiki/Events)
 * [Scoreboards](https://github.com/MC-Prison/Prison/wiki/Scoreboard-API)
