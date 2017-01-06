@@ -8,3 +8,4 @@
 ### APIs
 * [Events System](https://github.com/MC-Prison/Prison/wiki/Events)
 * [Scoreboards](https://github.com/MC-Prison/Prison/wiki/Scoreboard-API)
+* [Selection system](https://github.com/MC-Prison/Prison/wiki/Selection-System)
