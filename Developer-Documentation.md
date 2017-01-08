@@ -9,8 +9,8 @@ Welcome to the Prison Developer Documentation page. Here you will find useful in
 
 ## Pages
 
-1. [Introduction](https://github.com/MC-Prison/Prison/wiki/Introduction)
-2. [Create a module](https://github.com/MC-Prison/Prison/wiki/Creating-Modules)
+1. [Introduction](https://github.com/MC-Prison/Prison/wiki/Creating-Modules)
+2. [Create a module](https://github.com/MC-Prison/Prison/wiki/Creating-a-Module)
 3. [The module manager](https://github.com/MC-Prison/Prison/wiki/The-Module-Manager)
 
 ## Download prison
