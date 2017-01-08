@@ -7,4 +7,16 @@
 
 Welcome to the Prison Developer Documentation page. Here you will find useful information on how to develop your own modules for Prison 3.
 
+## Pages
 [TBC]
+
+## Download prison
+While it is recommended that you use a release, developers may want to build our Work-In-Progress GitHub repository. To do this, we've made a tool called PrisonBuild (it can be downloaded [here](https://github.com/MC-Prison/Prison/raw/prisonbuild/prisonbuild.jar)).
+
+This tool assumes you have your JAVA_HOME variable set to your JDK location, you have your GRADLE_HOME variable set to your Gradle installation location and that you have git installed and in your path.
+
+Once you've downloaded PrisonBuild, run this command in a new, empty directory that has prisonbuild.jar in it.
+
+    java -jar PrisonBuild.jar
+
+This will build the latest commit of Prison, and output it to `Spigot.zip` and `Sponge.zip`. Extract the correct archive for the correct platform! Enjoy!
