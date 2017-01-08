@@ -11,4 +11,4 @@ Welcome to the Prison User Documentation page. Here you will learn the basics of
 [TBC]
 
 ## Download prison
-At this time, Prison 3 is in heavy development. To obtain it, you will need to clone & build Prison. We've made a tool that can do this.
+At this time, Prison 3 is in heavy development so there are, unfortunately no releases.
