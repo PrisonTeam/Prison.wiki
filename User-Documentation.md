@@ -7,8 +7,8 @@
 
 Welcome to the Prison User Documentation page. Here you will learn the basics of Prison 3, and some advanced features if you need them.
 
-## External pages
+## Pages
 [TBC]
 
 ## Download prison
-At this time, Prison 3 is in heavy development so there are, unfortunately no releases.
+At this time, Prison 3 is in heavy development so there are, unfortunately, no releases.
