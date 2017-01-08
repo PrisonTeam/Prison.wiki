@@ -8,7 +8,10 @@
 Welcome to the Prison Developer Documentation page. Here you will find useful information on how to develop your own modules for Prison 3.
 
 ## Pages
-[TBC]
+
+1. [Introduction](https://github.com/MC-Prison/Prison/wiki/Introduction)
+2. [Create a module](https://github.com/MC-Prison/Prison/wiki/Creating-Modules)
+3. [The module manager](https://github.com/MC-Prison/Prison/wiki/The-Module-Manager)
 
 ## Download prison
 While it is recommended that you use a release, developers may want to build our Work-In-Progress GitHub repository. To do this, we've made a tool called PrisonBuild (it can be downloaded [here](https://github.com/MC-Prison/Prison/raw/prisonbuild/prisonbuild.jar)).
