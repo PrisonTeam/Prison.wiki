@@ -16,7 +16,7 @@ Welcome to the Prison Developer Documentation page. Here you will find useful in
 ## Download prison
 While it is recommended that you use a release, developers may want to build our Work-In-Progress GitHub repository. To do this, we've made a tool called PrisonBuild (it can be downloaded [here](https://github.com/MC-Prison/Prison/raw/prisonbuild/prisonbuild.jar)).
 
-Usually, the latest Prison commit is automatically built with Jenkins. If the Jenkins build is failing, PrisonBuild will not work! [![Build Status](http://dmp9software.co.uk/jenkins/job/Prison/badge/icon)](http://dmp9software.co.uk/jenkins/job/Prison)
+Usually, the latest Prison commit is automatically built with Jenkins. If the Jenkins build is failing, PrisonBuild will not work! [![Build Status](http://dmp9software.co.uk/jenkins/job/Prison/job/Prison/badge/icon?style=plastic)](http://dmp9software.co.uk/jenkins/job/Prison)
 
 This tool assumes you have your JAVA_HOME variable set to your JDK location, you have your GRADLE_HOME variable set to your Gradle installation location and that you have git installed and in your path.
 
