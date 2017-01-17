@@ -29,6 +29,9 @@ This will build the latest commit of Prison, and output it to `Spigot.zip` and `
 ## Development build status
 
 API: [![Build Status](http://dmp9software.co.uk/jenkins/job/Prison/job/Prison/badge/icon)](http://dmp9software.co.uk/jenkins/job/Prison/job/Prison)
+
 Mines: [![Build Status](http://dmp9software.co.uk/jenkins/job/Prison/job/Prison%20Mines/badge/icon)](http://dmp9software.co.uk/jenkins/job/Prison/job/Prison%20Mines)
+
 Ranks: [![Build Status](http://dmp9software.co.uk/jenkins/job/Prison/job/Prison%20Ranks/badge/icon)](http://dmp9software.co.uk/jenkins/job/Prison/job/Prison%20Ranks)
+
 Cells: [![Build Status](http://dmp9software.co.uk/jenkins/job/Prison/job/Prison%20Cells/badge/icon)](http://dmp9software.co.uk/jenkins/job/Prison/job/Prison%20Cells)
