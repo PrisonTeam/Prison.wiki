@@ -1,4 +1,5 @@
 > This guide is for the Prison Mines Release Candidate found [here](https://github.com/mc-prison/prisonmines/releases)
+
 Prison 3 introduces some changes to the mines component. At its most basic level, Prison Mines hasn't changed that much but refresh your mind with this handy guide!
 
 ## Make a mine
