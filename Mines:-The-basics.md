@@ -57,7 +57,7 @@ Replacing `<mineName>` with the name of your mine.
 
 If you don't want your mine anymore, simply delete it using:
 
-    /mines spawnpoint <mineName>
+    /mines delete <mineName>
 
 Replacing `<mineName>` with the name of your mine.
 
