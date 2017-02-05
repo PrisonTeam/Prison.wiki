@@ -1,4 +1,5 @@
 [Home](https://github.com/MC-Prison/Prison/wiki)
+[Versioning](https://github.com/MC-Prison/Prison/wiki/Versioning)
 
 ### Modules
 * [Introduction](https://github.com/MC-Prison/Prison/wiki/Creating-Modules)
