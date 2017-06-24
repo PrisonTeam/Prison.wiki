@@ -2,6 +2,8 @@
 
 [Versioning](https://github.com/MC-Prison/Prison/wiki/Versioning)
 
+[Design Guidelines](https://github.com/MC-Prison/Prison/wiki/Design-Guidelines)
+
 ### Modules
 * [Introduction](https://github.com/MC-Prison/Prison/wiki/Creating-Modules)
 * [Creating a module](https://github.com/MC-Prison/Prison/wiki/Creating-a-Module)
