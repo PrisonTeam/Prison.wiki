@@ -9,6 +9,7 @@
 
 ### APIs
 * [Events System](https://github.com/MC-Prison/Prison/wiki/Events)
+* [Chat Displays](https://github.com/MC-Prison/Prison/wiki/Chat-Displays)
 * [Scoreboards](https://github.com/MC-Prison/Prison/wiki/Scoreboard-API)
 * [Selection system](https://github.com/MC-Prison/Prison/wiki/Selection-System)
 * [Troubleshooter API](https://github.com/MC-Prison/Prison/wiki/Troubleshooter-API)
