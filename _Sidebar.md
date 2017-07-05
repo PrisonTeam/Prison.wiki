@@ -1,10 +1,11 @@
 ![Prison](https://faizaand.me/img/prison-logo.png)
 
-[Home](https://github.com/MC-Prison/Prison/wiki)
+***
 
-[Versioning](https://github.com/MC-Prison/Prison/wiki/Versioning)
+### Information
 
-[Design Guidelines](https://github.com/MC-Prison/Prison/wiki/Design-Guidelines)
+* [Versioning](https://github.com/MC-Prison/Prison/wiki/Versioning)
+* [Design Guidelines](https://github.com/MC-Prison/Prison/wiki/Design-Guidelines)
 
 ### Modules
 * [Introduction](https://github.com/MC-Prison/Prison/wiki/Creating-Modules)
