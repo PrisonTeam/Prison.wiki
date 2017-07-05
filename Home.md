@@ -1,4 +1,4 @@
-![Prison](https://static.mc-prison.tech/assets/images/banner.png)
+![Prison](https://faizaand.me/img/prison-banner.png)
 
 1. [What is Prison?](#what-is-prison)
 2. [Why should I use Prison?](#why-should-i-use-prison)
