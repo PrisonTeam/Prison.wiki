@@ -1,3 +1,5 @@
+![Prison](https://faizaand.me/img/prison-logo.png)
+
 [Home](https://github.com/MC-Prison/Prison/wiki)
 
 [Versioning](https://github.com/MC-Prison/Prison/wiki/Versioning)
